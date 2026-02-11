@@ -1,19 +1,30 @@
-# ML Regression Playground 🎯
+# ML Regression Playground
 
-A beginner-friendly machine learning playground focused on **regression algorithms** using Python and scikit-learn.
+This repository is an educational playground designed for practicing **Linear Regression** and **Multiple Linear Regression** models. The main goal is to predict laptop prices based on different features like **RAM**, **SSD**, and **CPU Score**.
 
-This repository is created for learning and practicing different types of regression models step by step.
+The models are implemented using **scikit-learn**, and **Matplotlib** is used for visualizations.
 
----
+## 📈 Models
 
-## 🚀 Features
-- Linear Regression implementation
-- Train / Test split
-- Model evaluation (MSE, R²)
-- Interactive prediction (mini-game style)
-- Data visualization with matplotlib
-- Scalable project structure
+### 1. **Linear Regression**
+- A **Simple Linear Regression** model has been created to predict laptop prices using **RAM** as the only feature.
+- The model achieves an R² score of **0.9983** on the training data.
 
----
+### 2. **Multiple Linear Regression**
+- A **Multiple Linear Regression** model uses **RAM**, **SSD**, and **CPU Score** as features to predict laptop prices.
+- The model achieves a strong R² score of **0.9983**, which shows a very strong relationship between the features and the target variable.
 
-## 📂 Project Structure
+## 🛠 Requirements
+
+To run this project, install the following dependencies:
+
+- `pandas`: Data processing and manipulation.
+- `numpy`: Numerical operations.
+- `scikit-learn`: Machine learning algorithms (Linear Regression, etc.).
+- `matplotlib`: Data visualization (plotting charts and graphs).
+- `joblib`: Saving and loading machine learning models.
+
+You can install all the required packages using:
+
+```bash
+pip install -r requirements.txt

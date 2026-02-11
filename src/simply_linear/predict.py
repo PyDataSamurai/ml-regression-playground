@@ -1,7 +1,7 @@
 import pandas as pd
 import joblib
 
-model = joblib.load("../models/linear_regression.pkl")
+model = joblib.load("../../models/linear_regression.pkl")
 
 print("💻 Laptop Price Predictor (Linear Regression)")
 print("Type 'q' to quit\n")

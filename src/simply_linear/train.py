@@ -6,7 +6,7 @@ import joblib
 import os
 
 # -------- Load data --------
-df = pd.read_excel("../data/laptop_prices_1000.xlsx")
+df = pd.read_excel("../data/simple_linear/laptop_prices_1000.xlsx")
 
 X = df[["ram"]]
 y = df["laptop_price"]
@@ -26,7 +26,7 @@ print("MSE:", mean_squared_error(y_test, y_pred))
 print("R2:", r2_score(y_test, y_pred))
 
 # -------- Save model --------
-os.makedirs("../models", exist_ok=True)
-joblib.dump(model, "../models/linear_regression.pkl")
+os.makedirs("../../models", exist_ok=True)
+joblib.dump(model, "../../models/linear_regression.pkl")
 
 print("✅ Linear Regression model trained and saved")
